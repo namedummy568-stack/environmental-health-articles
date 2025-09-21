@@ -1,0 +1,1 @@
+PFAS chemicals are a growing concern due to their persistence in the environment.
